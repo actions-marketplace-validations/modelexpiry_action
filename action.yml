@@ -34,7 +34,7 @@ inputs:
     default: ""
   version:
     description: "The modelexpiry CLI version to run."
-    default: "0.1.8"
+    default: "0.1.9"
 
 runs:
   using: composite
